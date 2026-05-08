@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+<body>
+    <h1>Bootstrap Heading 1</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quos autem necessitatibus beatae dolorem distinctio neque labore, quisquam velit tenetur, in commodi voluptas magni a hic temporibus illo porro fugit?</p>
+    <p class="lead">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eos ipsa repellat possimus eligendi, rerum magnam, nobis quibusdam tempore, reprehenderit necessitatibus fugiat ut quis perferendis. Dignissimos voluptates aut molestias exercitationem earum?</p>
+    <img src="./images/2.5.png" class="img-fluid"><br><br>
+    <!-- img-fluid class makes the image responsive and scales it to fit the container while maintaining its aspect ratio. -->
+    <button class="btn btn-primary">Primary</button>
+    <button class="btn btn-secondary">Secondary</button>
+    <button class="btn btn-success">Success</button>
+    <button class="btn btn-danger">Danger</button>
+    <button class="btn btn-warning">Warning</button>
+    <button class="btn btn-info">Info</button>
+    <button class="btn btn-light">Light</button>
+    <button class="btn btn-dark">Dark</button>
+    <button class="btn btn-link">Link</button>
+    <button class="btn btn-sm">Small</button>
+<br><br>
+    <button class="btn btn-primary">Notification<span class="badge bg-danger" style="border-radius: 100px;">1</span></button>
+<br><br>
+<div id="carouselExSlidesOnly" class="carousel  slide" data-bs-ride="carousel" style="width: 300px;">
+  <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="./images/2.2.png" class="d-block w-100" alt="slide1">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/2.3.png" class="d-block w-100" alt="slide2">
+        </div>
+        <div class="carousel-item">
+            <img src="./images/2.4.png" class="d-block w-100" alt="slide2">
+        </div>
+  </div>
+</div><br><br>
+<div class="container">
+    <div class="row">
+        <div class="col-12 col-md-6 col-lg-3">Column 1</div>
+        <div class="col-12 col-md-6 col-lg-3">Column 2</div>
+        <div class="col-12 col-md-6 col-lg-3">Column 3</div>
+        <div class="col-12 col-md-6 col-lg-3">Column 4</div>
+    </div>
+</div><br><br>
+<form style="width: 500px; margin: auto;">
+  <div class="mb-3">    <!--mb-3 adds margin-bottom of 12px-->
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </div>
+</form>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">My App</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">Features</a>
+            </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="card" style="width: 18rem;">
+    <img src="./images/2.2.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Card title</h5>
+      <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
